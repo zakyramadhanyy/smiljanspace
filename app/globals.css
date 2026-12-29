@@ -1,0 +1,19 @@
+:root {
+  --black: #070a09;
+  --ink: #121a18;
+  --green: #455553;
+  --ivory: #f4efe4;
+  --wood: #d0a274;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-font-smoothing: antialiased; }
+html { font-size: 62.5%; background: var(--black); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { font-family: var(--body), sans-serif; font-size: 1.8rem; line-height: 1.4; color: var(--ivory); overflow-x: clip; }
+a, button { -webkit-tap-highlight-color: rgb(244 239 228 / 0.12); }
+a { color: inherit; text-decoration: none; }
+button { border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+ul { list-style: none; }
+img { display: block; }
+:focus-visible { outline: 2px solid var(--ivory); outline-offset: 4px; }
+::selection { background: var(--wood); color: var(--black); }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-stopped { overflow: hidden; }
