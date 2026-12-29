@@ -34,4 +34,3 @@ Foto Instagram berasal dari postingan @smiljan.space tanggal 12 November 2023.
 - Menu dan harga; nama menu diambil dari artikel Manual Jakarta tahun 2022 dan 2026
 - Jam buka Progo, Bandung, dan jam Rejalma, Semarang (Linktree mencantumkan dua jam berbeda)
 - Izin tampil orang yang ada di foto
-# smiljanspace
